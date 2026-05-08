@@ -1,0 +1,16 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "frontend",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "dev"],
+      "port": 3000,
+      "cwd": "/Users/arpitkushwaha/Documents/Claude/Projects/AI Prediction/frontend",
+      "env": {
+        "NEXT_PUBLIC_API_URL": "http://localhost:8000",
+        "NEXT_PUBLIC_WS_URL": "ws://localhost:8000"
+      }
+    }
+  ]
+}
